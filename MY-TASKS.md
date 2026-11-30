@@ -2,9 +2,14 @@
 
 > 🕐 Son güncelleme: 30 Kasım 2026 Pazartesi
 
-**Toplam açık görev: 18**
+**Toplam açık görev: 19**
 
 ---
+
+## 📁 Abdullahon2006/mentor-platform (1)
+
+- [ ] **[#23 Remove SQLite workaround from relations delete + constraint checks for relations/availability](https://github.com/Abdullahon2006/mentor-platform/issues/23)**
+  - 🏷️ label yok · 🕐 30.11.2026
 
 ## 📁 itu-vcamp-team/management-todo (8)
 
