@@ -1,12 +1,15 @@
 # 📋 Görev Özetim
 
-> 🕐 Son güncelleme: 3 Aralık 2026 Perşembe
+> 🕐 Son güncelleme: 4 Aralık 2026 Cuma
 
-**Toplam açık görev: 19**
+**Toplam açık görev: 20**
 
 ---
 
-## 📁 Abdullahon2006/mentor-platform (1)
+## 📁 Abdullahon2006/mentor-platform (2)
+
+- [ ] **[#29 Milestone 3: MySQL verification, CQ-04/relations evidence, and final Ninova submission (Team Leader)](https://github.com/Abdullahon2006/mentor-platform/issues/29)**
+  - 🏷️ label yok · 🕐 04.12.2026
 
 - [ ] **[#23 Remove SQLite workaround from relations delete + constraint checks for relations/availability](https://github.com/Abdullahon2006/mentor-platform/issues/23)**
   - 🏷️ label yok · 🕐 30.11.2026
