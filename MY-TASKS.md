@@ -1,15 +1,12 @@
 # 📋 Görev Özetim
 
-> 🕐 Son güncelleme: 11 Aralık 2026 Cuma
+> 🕐 Son güncelleme: 12 Aralık 2026 Cumartesi
 
-**Toplam açık görev: 20**
+**Toplam açık görev: 19**
 
 ---
 
-## 📁 Abdullahon2006/mentor-platform (2)
-
-- [ ] **[#38 M2 feedback: remove or justify mentee_id/mentor_id in mentorship_relations](https://github.com/Abdullahon2006/mentor-platform/issues/38)**
-  - 🏷️ label yok · 🕐 08.12.2026
+## 📁 Abdullahon2006/mentor-platform (1)
 
 - [ ] **[#29 Milestone 3: MySQL verification, CQ-04/relations evidence, and final Ninova submission (Team Leader)](https://github.com/Abdullahon2006/mentor-platform/issues/29)**
   - 🏷️ label yok · 🕐 04.12.2026
