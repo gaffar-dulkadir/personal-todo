@@ -1,21 +1,18 @@
 # 📋 Görev Özetim
 
-> 🕐 Son güncelleme: 10 Aralık 2026 Perşembe
+> 🕐 Son güncelleme: 11 Aralık 2026 Cuma
 
-**Toplam açık görev: 21**
+**Toplam açık görev: 20**
 
 ---
 
-## 📁 Abdullahon2006/mentor-platform (3)
+## 📁 Abdullahon2006/mentor-platform (2)
 
 - [ ] **[#38 M2 feedback: remove or justify mentee_id/mentor_id in mentorship_relations](https://github.com/Abdullahon2006/mentor-platform/issues/38)**
   - 🏷️ label yok · 🕐 08.12.2026
 
 - [ ] **[#29 Milestone 3: MySQL verification, CQ-04/relations evidence, and final Ninova submission (Team Leader)](https://github.com/Abdullahon2006/mentor-platform/issues/29)**
   - 🏷️ label yok · 🕐 04.12.2026
-
-- [ ] **[#23 Remove SQLite workaround from relations delete + constraint checks for relations/availability](https://github.com/Abdullahon2006/mentor-platform/issues/23)**
-  - 🏷️ label yok · 🕐 30.11.2026
 
 ## 📁 itu-vcamp-team/management-todo (8)
 
