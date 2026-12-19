@@ -6,27 +6,19 @@
 
 ---
 
-## 📁 Abdullahon2006/mentor-platform (3)
-
-- [ ] **[#54 Milestone 4: Final Report, Presentation Slides, and Live Demo — Master Plan & Owners](https://github.com/Abdullahon2006/mentor-platform/issues/54)**
-  - 🏷️ `documentation` · 🕐 17.12.2026
-
-- [ ] **[#49 Milestone 4: Relations/Availability finalization, CQ-04 report/slides, and Ninova submission (Team Leader)](https://github.com/Abdullahon2006/mentor-platform/issues/49)**
-  - 🏷️ `documentation` · 🕐 17.12.2026
-
-- [ ] **[#29 Milestone 3: MySQL verification, CQ-04/relations evidence, and final Ninova submission (Team Leader)](https://github.com/Abdullahon2006/mentor-platform/issues/29)**
-  - 🏷️ label yok · 🕐 04.12.2026
-
 ## 📁 itu-vcamp-team/management-todo (8)
+
+- [ ] **[#100 Websitenin doldurulması](https://github.com/itu-vcamp-team/management-todo/issues/100)**
+  - 🏷️ label yok · 🕐 19.12.2026
+
+- [ ] **[#84 Drive/Genel dökümanların toparlanması, one-pager'ların düzenlenmesi vs.](https://github.com/itu-vcamp-team/management-todo/issues/84)**
+  - 🏷️ label yok · 🕐 19.12.2026
+
+- [ ] **[#75 hangi durumlarda genel toplantı, çalışma saatinin yapılmayacağının belirlenmesi](https://github.com/itu-vcamp-team/management-todo/issues/75)**
+  - 🏷️ label yok · 🕐 19.12.2026
 
 - [ ] **[#85 VCAMP Digital için ekip topla](https://github.com/itu-vcamp-team/management-todo/issues/85)**
   - 🏷️ label yok · 🕐 04.10.2026
-
-- [ ] **[#100 Websitenin doldurulması](https://github.com/itu-vcamp-team/management-todo/issues/100)**
-  - 🏷️ label yok · 🕐 03.08.2026
-
-- [ ] **[#84 Drive/Genel dökümanların toparlanması, one-pager'ların düzenlenmesi vs.](https://github.com/itu-vcamp-team/management-todo/issues/84)**
-  - 🏷️ label yok · 🕐 27.07.2026
 
 - [ ] **[#117 Medium Blog Paylaşımı - Furkan Ahmet](https://github.com/itu-vcamp-team/management-todo/issues/117)**
   - 🏷️ label yok · 🕐 13.07.2026
@@ -37,11 +29,19 @@
 - [ ] **[#86 Kişilerin hangi projelerde ve yönetim ekiplerinde olduğu döküman](https://github.com/itu-vcamp-team/management-todo/issues/86)**
   - 🏷️ label yok · 🕐 04.07.2026
 
-- [ ] **[#75 hangi durumlarda genel toplantı, çalışma saatinin yapılmayacağının belirlenmesi](https://github.com/itu-vcamp-team/management-todo/issues/75)**
-  - 🏷️ label yok · 🕐 22.06.2026
-
 - [ ] **[#19 3. Staj hedefi operasyona çevrilmeli. 10 kişi staj hedefi vardı, net aksiyon alınmadı. Bu bir koordinatöre atanmalı, her üyenin staj hedefi birer birer takip edilmeli. Hedef koymak yetmez.](https://github.com/itu-vcamp-team/management-todo/issues/19)**
   - 🏷️ label yok · 🕐 28.05.2026
+
+## 📁 Abdullahon2006/mentor-platform (3)
+
+- [ ] **[#54 Milestone 4: Final Report, Presentation Slides, and Live Demo — Master Plan & Owners](https://github.com/Abdullahon2006/mentor-platform/issues/54)**
+  - 🏷️ `documentation` · 🕐 17.12.2026
+
+- [ ] **[#49 Milestone 4: Relations/Availability finalization, CQ-04 report/slides, and Ninova submission (Team Leader)](https://github.com/Abdullahon2006/mentor-platform/issues/49)**
+  - 🏷️ `documentation` · 🕐 17.12.2026
+
+- [ ] **[#29 Milestone 3: MySQL verification, CQ-04/relations evidence, and final Ninova submission (Team Leader)](https://github.com/Abdullahon2006/mentor-platform/issues/29)**
+  - 🏷️ label yok · 🕐 04.12.2026
 
 ## 📁 itu-vcamp-team/VCAMP-Event-Tracker (1)
 
