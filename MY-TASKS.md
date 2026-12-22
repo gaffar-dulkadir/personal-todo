@@ -2,7 +2,7 @@
 
 > 🕐 Son güncelleme: 22 Aralık 2026 Salı
 
-**Toplam açık görev: 21**
+**Toplam açık görev: 18**
 
 ---
 
@@ -31,17 +31,6 @@
 
 - [ ] **[#19 3. Staj hedefi operasyona çevrilmeli. 10 kişi staj hedefi vardı, net aksiyon alınmadı. Bu bir koordinatöre atanmalı, her üyenin staj hedefi birer birer takip edilmeli. Hedef koymak yetmez.](https://github.com/itu-vcamp-team/management-todo/issues/19)**
   - 🏷️ label yok · 🕐 28.05.2026
-
-## 📁 Abdullahon2006/mentor-platform (3)
-
-- [ ] **[#54 Milestone 4: Final Report, Presentation Slides, and Live Demo — Master Plan & Owners](https://github.com/Abdullahon2006/mentor-platform/issues/54)**
-  - 🏷️ `documentation` · 🕐 17.12.2026
-
-- [ ] **[#49 Milestone 4: Relations/Availability finalization, CQ-04 report/slides, and Ninova submission (Team Leader)](https://github.com/Abdullahon2006/mentor-platform/issues/49)**
-  - 🏷️ `documentation` · 🕐 17.12.2026
-
-- [ ] **[#29 Milestone 3: MySQL verification, CQ-04/relations evidence, and final Ninova submission (Team Leader)](https://github.com/Abdullahon2006/mentor-platform/issues/29)**
-  - 🏷️ label yok · 🕐 04.12.2026
 
 ## 📁 itu-vcamp-team/VCAMP-Event-Tracker (1)
 
